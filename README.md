@@ -4,6 +4,24 @@ A Windows tray application written in C# for rotating desktop wallpapers and opt
 
 The application icon was created with AI.
 
+## Screenshots
+
+![Settings for wallpaper rotation, language, and appearance](docs/screenshots/settings.png)
+
+<details>
+<summary>Wallpaper gallery</summary>
+
+![Wallpaper gallery with thumbnails, a favorite, and per-monitor controls](docs/screenshots/gallery.png)
+
+</details>
+
+<details>
+<summary>System monitoring</summary>
+
+![System monitoring charts for CPU, RAM, and drive activity](docs/screenshots/system-monitoring.png)
+
+</details>
+
 ## Run
 
 - **Development:** Open `DesktopUtility.sln` in Visual Studio 2022 with the **.NET desktop development** workload and .NET 8 targeting packs. Press F5. The app starts in the Windows notification area and may appear under the tray overflow arrow.
