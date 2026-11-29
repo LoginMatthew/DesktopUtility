@@ -24,7 +24,18 @@ The application icon was created with AI.
 
 ## Run
 
-- **Development:** Open `DesktopUtility.sln` in Visual Studio 2022 with the **.NET desktop development** workload and .NET 8 targeting packs. Press F5. The app starts in the Windows notification area and may appear under the tray overflow arrow.
+### Windows x64 downloads
+
+Download a build from [GitHub Releases](https://github.com/LoginMatthew/DesktopUtility/releases).
+
+- **Framework-dependent (`*-win-x64.zip`)** requires the x64 .NET 8 Desktop Runtime.
+- **Self-contained (`*-win-x64-self-contained.zip`)** includes the .NET 8 Desktop Runtime.
+
+Extract the ZIP to a writable folder and run the included `.exe`. The app starts in the Windows notification area and may appear under the tray overflow arrow.
+
+### Development
+
+Open `DesktopUtility.sln` in Visual Studio 2022 with the **.NET desktop development** workload and .NET 8 targeting packs. Press F5.
 
 Select **Help** in Gallery, Settings, or System monitoring for instructions on that page.
 
