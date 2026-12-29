@@ -24,18 +24,7 @@ The application icon was created with AI.
 
 ## Run
 
-### Windows x64 downloads
-
-Download a build from [GitHub Releases](https://github.com/LoginMatthew/DesktopUtility/releases).
-
-- **Framework-dependent (`*-win-x64.zip`)** requires the x64 .NET 8 Desktop Runtime.
-- **Self-contained (`*-win-x64-self-contained.zip`)** includes the .NET 8 Desktop Runtime.
-
-Extract the ZIP to a writable folder and run the included `.exe`. The app starts in the Windows notification area and may appear under the tray overflow arrow.
-
-### Development
-
-Open `DesktopUtility.sln` in Visual Studio 2022 with the **.NET desktop development** workload and .NET 8 targeting packs. Press F5.
+Open `DesktopUtility.sln` in Visual Studio 2022 with the **.NET desktop development** workload and .NET 8 targeting packs. Press F5. The app starts in the Windows notification area and may appear under the tray overflow arrow.
 
 Select **Help** in Gallery, Settings, or System monitoring for instructions on that page.
 
@@ -95,3 +84,11 @@ Run `dotnet test DesktopUtility.sln` or open Test Explorer in Visual Studio. Cor
 ## Roadmap
 
 1. **Move to .NET 10.** Update the target framework when development moves to Visual Studio 2026 and verify the application on the target Windows versions.
+
+## Copyright and usage
+
+Copyright (c) 2026 LoginMatthew. All rights reserved.
+
+This repository is published for portfolio and viewing purposes. This notice grants no additional license to copy, modify, distribute, or otherwise reuse LoginMatthew's original work.
+
+Rights under applicable law and [GitHub's Terms of Service](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#5-license-grant-to-other-users), including viewing and forking public repositories on GitHub, remain unaffected. Third-party components and assets remain subject to their respective licenses.
