@@ -75,6 +75,8 @@ For game FPS, open **Window FPS**, use **Download PresentMon 2.6.0**, select the
 
 The application targets .NET 8 to match the development and target machines.
 
+[Microsoft support for .NET 8](https://dotnet.microsoft.com/en-us/platform/support/policy/dotnet-core) ended on November 10, 2026. Upgrade to a supported .NET version before using the application in production.
+
 A new metric defines its reading in Core and implements `ISystemMetricReader`. `WindowsMetricReaders` supplies the platform reader, and the monitoring view models present its data. The sampler picks up individual `SystemMetric` flags, and `SampleHistory<T>` supplies bounded history without WPF dependencies.
 
 ## Tests
